@@ -1,1 +1,0 @@
-bottom of Hello-World wiki
